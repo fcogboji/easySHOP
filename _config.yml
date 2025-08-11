@@ -1,0 +1,22 @@
+title: easySHOP
+description: Simple, fast, and reliable.
+url: 
+baseurl: 
+
+# Use a GitHub Pages-supported remote theme
+plugins:
+  - jekyll-remote-theme
+  - jekyll-sitemap
+  - jekyll-seo-tag
+remote_theme: pages-themes/cayman@v0.2.0
+
+markdown: kramdown
+
+# Exclude build artifacts
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - README.md
+  - LICENSE
